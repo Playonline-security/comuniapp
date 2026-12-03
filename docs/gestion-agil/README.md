@@ -10,3 +10,7 @@ Documentación de planificación, seguimiento y validación de ComuniApp – Red
 - [Requisitos no funcionales](requisitos/no-funcionales.md)
 
 La especificación organiza los requisitos mediante identificadores únicos y criterios de verificación. Los resultados de evaluación se registran por separado de las condiciones de aceptación.
+
+## Planificación
+
+- [Cronograma del proyecto y distribución de sprints](planificacion/README.md)
