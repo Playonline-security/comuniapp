@@ -38,6 +38,10 @@ RQF identifica requisitos funcionales; M identifica módulos; CV identifica crit
 
 ## 4. Especificación de requisitos
 
+<table>
+<tr>
+<td>
+
 ### RQF-001 - Registro de usuarios
 
 | Campo | Valor |
@@ -67,6 +71,14 @@ Crear una cuenta mediante nombre, correo, contraseña, confirmación y rol.
 
 **Referencias técnicas:** AuthContext, RegisterView.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQF-002 - Inicio de sesión
 
 | Campo | Valor |
@@ -94,6 +106,14 @@ Acceder mediante credenciales registradas.
 
 **Referencias técnicas:** AuthContext, LoginView.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQF-003 - Cierre de sesión
 
 | Campo | Valor |
@@ -119,6 +139,14 @@ Finalizar la sesión activa.
 - CV-003.03: Intentar acceder a una ruta protegida.
 
 **Referencias técnicas:** AuthContext, Navbar.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQF-004 - Control de acceso según rol
 
@@ -148,6 +176,14 @@ Restringir vistas y operaciones según sesión y rol.
 
 **Referencias técnicas:** AppRoutes, ProtectedRoute.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQF-005 - Visualización del catálogo
 
 | Campo | Valor |
@@ -174,6 +210,14 @@ Consultar publicaciones mediante tarjetas.
 - CV-005.03: Abrir detalle desde tarjeta.
 
 **Referencias técnicas:** HomeView, ServiceCard.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQF-006 - Búsqueda de servicios
 
@@ -203,6 +247,14 @@ Localizar servicios por texto.
 
 **Referencias técnicas:** HomeView, serviceHelpers.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQF-007 - Filtrado y ordenamiento
 
 | Campo | Valor |
@@ -231,6 +283,14 @@ Organizar el catálogo por categoría y criterios de orden.
 
 **Referencias técnicas:** HomeView, serviceHelpers.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQF-008 - Consulta detallada de servicios
 
 | Campo | Valor |
@@ -257,6 +317,14 @@ Consultar información ampliada de una publicación.
 - CV-008.04: Comprobar navegación de retorno.
 
 **Referencias técnicas:** ServiceDetailView, ImageGallery.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQF-009 - Consulta de medios de contacto
 
@@ -287,6 +355,14 @@ Consultar medios de contacto del proveedor.
 
 **Referencias técnicas:** ContactModal, ServiceDetailView.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQF-010 - Consulta de publicaciones propias
 
 | Campo | Valor |
@@ -313,6 +389,14 @@ Consultar y administrar publicaciones propias.
 - CV-010.03: Comprobar acciones disponibles.
 
 **Referencias técnicas:** EntrepreneurDashboardView.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQF-011 - Creación de publicaciones
 
@@ -343,6 +427,14 @@ Registrar una publicación de producto o servicio.
 
 **Referencias técnicas:** ServiceForm, ServiceContext, validators.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQF-012 - Edición de publicaciones
 
 | Campo | Valor |
@@ -371,6 +463,14 @@ Modificar una publicación propia.
 
 **Referencias técnicas:** ServiceFormView, ServiceContext.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQF-013 - Eliminación de publicaciones
 
 | Campo | Valor |
@@ -397,6 +497,14 @@ Eliminar una publicación propia previa confirmación.
 - CV-013.04: Comprobar ausencia en catálogo y panel.
 
 **Referencias técnicas:** EntrepreneurDashboardView, ServiceContext.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQF-014 - Registro de reseñas y calificaciones
 
@@ -428,6 +536,14 @@ Valorar servicios y registrar comentarios.
 
 **Referencias técnicas:** ReviewForm, ServiceContext.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQF-015 - Consulta de reseñas y calificaciones
 
 | Campo | Valor |
@@ -455,6 +571,14 @@ Consultar comentarios y valoración agregada.
 - CV-015.04: Evaluar servicio sin reseñas.
 
 **Referencias técnicas:** ReviewList, RatingStars, serviceHelpers.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQF-016 - Gestión del perfil de usuario
 
@@ -486,6 +610,14 @@ Actualizar información del perfil.
 
 **Referencias técnicas:** ProfileEditView, AuthContext.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQF-017 - Persistencia local de información
 
 | Campo | Valor |
@@ -513,6 +645,14 @@ Conservar información mediante almacenamiento local.
 - CV-017.04: Recuperar reseñas.
 
 **Referencias técnicas:** useLocalStorage, storage.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQF-018 - Validaciones y retroalimentación
 
@@ -542,6 +682,10 @@ Validar entradas y comunicar resultados.
 - CV-018.04: Comprobar actualización visual de resultados.
 
 **Referencias técnicas:** validators, ToastContext, ServiceForm.
+
+</td>
+</tr>
+</table>
 
 ## 5. Verificación y trazabilidad
 
