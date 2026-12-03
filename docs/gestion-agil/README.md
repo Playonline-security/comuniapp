@@ -14,3 +14,8 @@ La especificación organiza los requisitos mediante identificadores únicos y cr
 ## Planificación
 
 - [Cronograma del proyecto y distribución de sprints](planificacion/README.md)
+
+## Seguimiento
+
+- [Eventos Scrum y seguimiento](seguimiento/eventos-scrum.md)
+- [Registro de incidencias](https://github.com/Playonline-security/comuniapp/issues)
