@@ -32,6 +32,10 @@ RQNF identifica requisitos no funcionales y CV-NF sus criterios de verificación
 
 ## 4. Especificación de requisitos
 
+<table>
+<tr>
+<td>
+
 ### RQNF-001 - Usabilidad
 
 | Campo | Valor |
@@ -60,6 +64,14 @@ La interfaz debe permitir realizar operaciones principales sin conocimientos té
 - CV-NF-001.03: Calcular tasa de finalización e identificar dificultades.
 
 **Referencias y consideraciones:** RQF-001 a RQF-016
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQNF-002 - Consistencia visual
 
@@ -90,6 +102,14 @@ Mantener uniformidad de estilos y patrones de interacción.
 
 **Referencias y consideraciones:** src/components/common/ y src/components/layout/
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQNF-003 - Claridad de la información
 
 | Campo | Valor |
@@ -119,6 +139,14 @@ Presentar información organizada para identificar y comparar servicios.
 - CV-NF-003.03: Comprobar etiquetas e instrucciones.
 
 **Referencias y consideraciones:** RQF-005, 008, 009, 011, 012 y 016
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQNF-004 - Retroalimentación de operaciones
 
@@ -151,6 +179,14 @@ Comunicar resultados, errores y estados de forma clara.
 
 **Referencias y consideraciones:** RQF-018 y operaciones interactivas
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQNF-005 - Tiempo de respuesta
 
 | Campo | Valor |
@@ -179,6 +215,14 @@ Responder oportunamente a las operaciones principales.
 - CV-NF-005.03: Registrar tiempos individuales, promedio, máximo y excedencias.
 
 **Referencias y consideraciones:** RQF-005, 006, 007, 011, 012 y 013
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQNF-006 - Compatibilidad de navegadores
 
@@ -210,6 +254,14 @@ Ejecutar funciones esenciales en versiones estables de Chrome, Firefox y Edge di
 
 **Referencias y consideraciones:** RQF-001 a RQF-018
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQNF-007 - Diseño adaptable
 
 | Campo | Valor |
@@ -240,6 +292,14 @@ Adaptar interfaz conservando legibilidad y disponibilidad funcional.
 - CV-NF-007.04: Registrar problemas de distribución e interacción.
 
 **Referencias y consideraciones:** src/components/ y src/views/
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQNF-008 - Accesibilidad web
 
@@ -276,6 +336,14 @@ Considerar diferentes capacidades y tecnologías de asistencia.
 
 **Referencias y consideraciones:** [WCAG 2.2](https://www.w3.org/TR/WCAG22/), criterios seleccionados A y AA. No implica conformidad integral.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQNF-009 - Integridad de la información local
 
 | Campo | Valor |
@@ -304,6 +372,14 @@ Conservar consistencia de datos tras operaciones y recarga.
 - CV-NF-009.03: Evaluar conservación de registros no involucrados.
 
 **Referencias y consideraciones:** RQF-017. La eliminación de datos locales impide garantizar su recuperación.
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
 
 ### RQNF-010 - Restricción de acceso a operaciones
 
@@ -336,6 +412,14 @@ Restringir operaciones según sesión, rol y propiedad.
 
 **Referencias y consideraciones:** RQF-004, 012, 013 y 014. Los controles y credenciales son locales; no equivalen a autorización de servidor. No utilizar credenciales reales ni información sensible.
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQNF-011 - Modularidad del código
 
 | Campo | Valor |
@@ -367,6 +451,14 @@ Separar responsabilidades para facilitar mantenimiento y reutilización.
 
 **Referencias y consideraciones:** src/components/, src/views/, src/context/, src/services/, src/utils/ y src/routes/
 
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td>
+
 ### RQNF-012 - Capacidad de prueba
 
 | Campo | Valor |
@@ -397,6 +489,10 @@ Disponer de pruebas automatizadas para componentes, utilidades y flujos.
 - CV-NF-012.04: Registrar resultados y fallos.
 
 **Referencias y consideraciones:** TESTING.md, package.json, vite.config.js y archivos de pruebas
+
+</td>
+</tr>
+</table>
 
 ## 5. Verificación y trazabilidad
 
