@@ -24,3 +24,5 @@ La especificación organiza los requisitos mediante identificadores únicos y cr
 
 - [Pruebas con usuarios y resultados técnicos](validacion/pruebas-usuario.md)
 - [Evaluación de accesibilidad](validacion/accesibilidad.md)
+
+- [Gestión de cambios y adaptación](seguimiento/cambios.md)
