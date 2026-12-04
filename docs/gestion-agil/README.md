@@ -18,11 +18,10 @@ La especificación organiza los requisitos mediante identificadores únicos y cr
 ## Seguimiento
 
 - [Eventos Scrum y seguimiento](seguimiento/eventos-scrum.md)
+- [Gestión de cambios y adaptación](seguimiento/cambios.md)
 - [Registro de incidencias](https://github.com/Playonline-security/comuniapp/issues)
 
 ## Validación
 
 - [Pruebas con usuarios y resultados técnicos](validacion/pruebas-usuario.md)
 - [Evaluación de accesibilidad](validacion/accesibilidad.md)
-
-- [Gestión de cambios y adaptación](seguimiento/cambios.md)
