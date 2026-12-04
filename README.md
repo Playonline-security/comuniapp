@@ -102,7 +102,7 @@ comuniapp/
 ## Instalación
 
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/Playonline-security/comuniapp.git
 cd comuniapp
 npm install
 ```
@@ -144,9 +144,7 @@ npm run deploy
 
 Este comando ejecuta `predeploy` (build) y publica `dist/` con **gh-pages**. Requiere tener configurado el remoto `origin` y permisos sobre el repositorio.
 
-URL típica de despliegue:
-
-`https://<usuario>.github.io/comuniapp/`
+Aplicación publicada: [ComuniApp](https://playonline-security.github.io/comuniapp/).
 
 ---
 
@@ -169,6 +167,12 @@ En el navegador: **DevTools → Application → Local Storage** → eliminar la 
 ## Documentación de pruebas
 
 Consulta **[TESTING.md](./TESTING.md)** para la estrategia de pruebas, comandos y reporte de cobertura.
+
+---
+
+## Documentación de gestión ágil
+
+Consulta el [índice de gestión ágil](./docs/gestion-agil/README.md) para acceder a los requisitos, la planificación, la trazabilidad, el seguimiento y los resultados de validación del proyecto.
 
 ---
 
