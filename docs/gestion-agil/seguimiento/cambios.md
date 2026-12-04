@@ -34,7 +34,7 @@ La incorporación de reseñas amplió el alcance funcional original; los demás 
 
 ## Fuentes y seguimiento
 
-- Actividad 3 – Sitio Web, apartado Evolución del MVP y decisiones de diseño, pp. 52–56 (2026).
+- Registro histórico de evolución del MVP (documentación interna del proyecto).
 - [Requisitos funcionales](../requisitos/funcionales.md) y [no funcionales](../requisitos/no-funcionales.md).
 - [Pruebas con usuarios y resultados técnicos](../validacion/pruebas-usuario.md).
 - [Evaluación de accesibilidad](../validacion/accesibilidad.md).
