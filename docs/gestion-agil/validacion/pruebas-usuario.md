@@ -54,14 +54,14 @@ Evaluación del 03/12/2026, versión 1.0.0, main fd85cdd5 según informe. Fuente
 | Vitest | 29 archivos, 102/102 pruebas aprobadas |
 | Cobertura | Sentencias 89,14 %, ramas 80,37 %, funciones 89,52 %, líneas 90,78 % |
 | ESLint / build | Sin errores reportados / exitoso |
-| Escenarios de navegador | 20 aprobados y 2 parciales según agente, 22 en total |
+| Escenarios de navegador | 20 aprobados y 2 parciales según el informe de ejecución, 22 en total |
 | Compatibilidad | Flujo acceso-catálogo-detalle-salida aprobado en Chrome, Edge y Firefox de Playwright |
 | Responsive | 8 comprobaciones sin desbordamiento en bienvenida y catálogo |
 | Rendimiento | 30 tiempos inferiores a 3 s; cinco de eliminación sin confirmación de efecto |
 
 RQNF-012: aprobado para suite y cobertura ejecutadas. RQNF-005, 006 y 007: evidencia parcial respecto al alcance completo. Los 22 escenarios no equivalen a los 99 CA. No se calcula porcentaje de aceptación global.
 
-Reservas funcionales: HU-001 y HU-002 campos vacíos sin mensaje visible; login manual no confirmado; HU-003 retorna a login en registro de prueba, no bienvenida; HU-006 solo acredita presencia de selector; HU-012 acredita cancelación, no eliminación efectiva; HU-016 no acredita individualmente foto y contacto. El caso denominado HU-017.01 por el agente se reclasifica como persistencia transversal (RQF-017/RQNF-009), no nueva historia.
+Reservas funcionales: HU-001 y HU-002 campos vacíos sin mensaje visible; login manual no confirmado; HU-003 retorna a login en registro de prueba, no bienvenida; HU-006 solo acredita presencia de selector; HU-012 acredita cancelación, no eliminación efectiva; HU-016 no acredita individualmente foto y contacto. El caso identificado como HU-017.01 en el registro de pruebas se reclasifica como persistencia transversal (RQF-017/RQNF-009), no nueva historia.
 
 Las cinco mediciones de eliminación indican antes=1 después=1. No acreditan la operación completa. Los tiempos se conservan como observaciones de GitHub Pages, sin extrapolarlos a otros entornos. No se realizaron nuevas pruebas con participantes humanos ni se acredita el objetivo del 90 % de éxito autónomo del MVP.
 
