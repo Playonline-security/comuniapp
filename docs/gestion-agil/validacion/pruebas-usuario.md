@@ -2,7 +2,7 @@
 
 ## 1. Antecedentes
 
-El informe Actividad 3 - Sitio Web (pp. 43–48) documenta pruebas Goal-Based en Maze sobre el prototipo de alta fidelidad, con perfiles residente y emprendedor. Se contemplaron éxito, tiempo, clics incorrectos y preguntas cualitativas. Los resultados narrativos indican facilidad general de acceso y navegación, con oportunidades de mejora. No se extrapolan estos resultados al MVP actual ni se atribuyen a los sprints de la línea base 2026-2.
+El registro histórico de usabilidad del proyecto documenta pruebas Goal-Based en Maze sobre el prototipo de alta fidelidad, con perfiles residente y emprendedor. Se contemplaron éxito, tiempo, clics incorrectos y preguntas cualitativas. Los resultados narrativos indican facilidad general de acceso y navegación, con oportunidades de mejora. No se extrapolan estos resultados al MVP actual ni se atribuyen a los sprints de la línea base 2026-2.
 
 | Hallazgo | Evidencia histórica | Mejora reportada | Relación |
 |---|---|---|---|
@@ -10,7 +10,7 @@ El informe Actividad 3 - Sitio Web (pp. 43–48) documenta pruebas Goal-Based en
 | HAZ-002 | Dudas en campos de creación de publicaciones | Reorganización de campos | HU-010 |
 | HAZ-003 | Clics adicionales en perfil y accesos secundarios | Iconografía y navegación | HU-015, TASK-004 |
 
-Fuente: Actividad 3 - Sitio Web, pp. 43–46. Beneficios esperados, no medición comparativa posterior.
+Fuente: registro histórico de usabilidad del prototipo (documentación interna del proyecto). Beneficios esperados, no medición comparativa posterior.
 
 ## 2. Protocolo de validación del MVP
 
@@ -41,7 +41,7 @@ Presentar resultados en Sprint Review cuando estén disponibles; registrar incid
 
 ## 6. Antecedentes técnicos
 
-El informe anterior (pp. 59–65) reporta pruebas unitarias y de integración correctas en autenticación, búsqueda, publicaciones, reseñas, contacto y navegación. Cobertura histórica (p. 64): sentencias 89,64 %, ramas 80,00 %, funciones 86,92 %, líneas 90,68 %. No constituye una ejecución actual. Consultar [TESTING.md](../../../TESTING.md) y [TASK-008](https://trello.com/c/WZPIjLdg). Para verificar la versión actual, ejecutar npm ci y npm run test:coverage en una copia local, registrar SHA, entorno, resultados y cobertura. Medir rendimiento por separado conforme a TASK-008.
+El registro histórico de validación técnica reporta pruebas unitarias y de integración correctas en autenticación, búsqueda, publicaciones, reseñas, contacto y navegación. Cobertura histórica: sentencias 89,64 %, ramas 80,00 %, funciones 86,92 %, líneas 90,68 %. No constituye una ejecución actual. Consultar [TESTING.md](../../../TESTING.md) y [TASK-008](https://trello.com/c/WZPIjLdg). Para verificar la versión actual, ejecutar npm ci y npm run test:coverage en una copia local, registrar SHA, entorno, resultados y cobertura. Medir rendimiento por separado conforme a TASK-008.
 
 [Volver al índice](../README.md)
 
